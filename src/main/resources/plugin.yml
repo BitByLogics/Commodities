@@ -1,0 +1,100 @@
+name: Commodities
+version: ${project.version}
+author: BitByLogic
+main: net.bitbylogic.commodities.CommoditiesPlugin
+api-version: "26.3"
+description: Essential player and staff commands.
+
+commands:
+  gamemode:
+    description: Sets the game mode of a player.
+    usage: /gamemode <type> [player]
+    aliases: [gm]
+  god:
+    description: Toggles god mode for a player.
+    usage: /god [player]
+  openinv:
+    description: Opens and edits the inventory of a player.
+    usage: /openinv <player>
+    aliases: [invsee]
+  enderchest:
+    description: Opens the ender chest of a player.
+    usage: /enderchest [player]
+    aliases: [ec, echest]
+  fix:
+    description: Restores the durability of the item in your hand.
+    usage: /fix
+  tpa:
+    description: Sends a teleport request to a player.
+    usage: /tpa <player>
+  tpaccept:
+    description: Accepts a pending teleport request.
+    usage: /tpaccept
+  tpdeny:
+    description: Denies a pending teleport request.
+    usage: /tpdeny
+  trash:
+    description: Opens a menu that deletes any items placed inside it.
+    usage: /trash
+  commodities:
+    description: Reloads the Commodities configuration.
+    usage: /commodities reload
+    aliases: [commod]
+
+permissions:
+  commodities.*:
+    description: Grants every Commodities permission.
+    default: op
+    children:
+      commodities.gamemode: true
+      commodities.gamemode.others: true
+      commodities.god: true
+      commodities.god.others: true
+      commodities.openinv: true
+      commodities.enderchest: true
+      commodities.enderchest.others: true
+      commodities.fix: true
+      commodities.tpa: true
+      commodities.tpaccept: true
+      commodities.tpdeny: true
+      commodities.trash: true
+      commodities.reload: true
+  commodities.reload:
+    description: Allows reloading the plugin configuration.
+    default: op
+  commodities.gamemode:
+    description: Allows changing your own game mode.
+    default: op
+  commodities.gamemode.others:
+    description: Allows changing the game mode of other players.
+    default: op
+  commodities.god:
+    description: Allows toggling your own god mode.
+    default: op
+  commodities.god.others:
+    description: Allows toggling god mode for other players.
+    default: op
+  commodities.openinv:
+    description: Allows opening and editing the inventory of a player.
+    default: op
+  commodities.enderchest:
+    description: Allows opening your own ender chest.
+    default: op
+  commodities.enderchest.others:
+    description: Allows opening the ender chest of other players.
+    default: op
+  commodities.fix:
+    description: Allows repairing the item in your hand.
+    default: op
+  commodities.tpa:
+    description: Allows sending teleport requests.
+    default: true
+  commodities.tpaccept:
+    description: Allows accepting teleport requests.
+    default: true
+  commodities.tpdeny:
+    description: Allows denying teleport requests.
+    default: true
+  commodities.trash:
+    description: Allows opening the trash menu.
+    default: true

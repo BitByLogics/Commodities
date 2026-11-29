@@ -1,0 +1,43 @@
+No-Permission: "&cYou do not have permission to do that."
+Players-Only: "&cOnly players can run this command."
+Console-Must-Specify-Player: "&cYou must specify a player when running this command from the console."
+Player-Not-Found: "&cThe player &e{player} &cis not online."
+
+Usage-Gamemode: "&cUsage: /gamemode <survival|creative|adventure|spectator> [player]"
+Usage-Openinv: "&cUsage: /openinv <player>"
+Usage-Tpa: "&cUsage: /tpa <player>"
+Usage-Reload: "&cUsage: /commodities reload"
+
+Reload-Success: "&aReloaded the configuration and messages."
+
+Gamemode-Invalid: "&cUnknown game mode &e{input}&c."
+Gamemode-Changed-Self: "&aYour game mode is now &e{gamemode}&a."
+Gamemode-Changed-Other: "&aSet the game mode of &e{player} &ato &e{gamemode}&a."
+
+God-Enabled-Self: "&aGod mode has been &eenabled&a."
+God-Disabled-Self: "&aGod mode has been &cdisabled&a."
+God-Enabled-Other: "&aEnabled god mode for &e{player}&a."
+God-Disabled-Other: "&aDisabled god mode for &e{player}&a."
+
+Openinv-Opened: "&aOpened the inventory of &e{player}&a."
+Enderchest-Opened-Other: "&aOpened the ender chest of &e{player}&a."
+
+Fix-Nothing-In-Hand: "&cYou are not holding an item."
+Fix-Not-Repairable: "&cThat item cannot be repaired."
+Fix-Already-Repaired: "&cThat item is already at full durability."
+Fix-Success: "&aYour item has been repaired."
+
+Tpa-Cannot-Request-Self: "&cYou cannot send a teleport request to yourself."
+Tpa-Request-Sent: "&aSent a teleport request to &e{player}&a. It expires in &e{seconds} &aseconds."
+Tpa-Request-Received: "&e{player} &awants to teleport to you. Type &e/tpaccept &ato accept or &e/tpdeny &ato deny. It expires in &e{seconds} &aseconds."
+Tpa-No-Pending-Request: "&cYou have no pending teleport requests."
+Tpa-No-Request-From: "&cYou have no pending teleport request from &e{player}&c."
+Tpa-Request-Expired-Requester: "&cYour teleport request to &e{player} &chas expired."
+Tpa-Request-Expired-Target: "&cThe teleport request from &e{player} &chas expired."
+Tpa-Requester-Offline: "&cThe player who sent the request is no longer online."
+Tpa-Accepted-Target: "&aAccepted the teleport request from &e{player}&a."
+Tpa-Accepted-Requester: "&e{player} &aaccepted your teleport request."
+Tpa-Denied-Target: "&aDenied the teleport request from &e{player}&a."
+Tpa-Denied-Requester: "&e{player} &cdenied your teleport request."
+
+Trash-Title: "&8Trash"
